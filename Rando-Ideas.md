@@ -1,2 +1,3 @@
 - Create "impact" (ugh) anecdotes (e.g. http://impactsunpacked.mcmaster.ca) that show us doing what we say we do  
+- Different layouts/templates or site locations by type of post. E.g. to encourage quick news posts, game reviews, etc. If layouts aren't that different, maybe just use tags/categories instead to pull these into separate places on site?  
 - 
