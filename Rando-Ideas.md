@@ -1,0 +1,2 @@
+- Create "impact" (ugh) anecdotes (e.g. http://impactsunpacked.mcmaster.ca) that show us doing what we say we do  
+- 
