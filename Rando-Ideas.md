@@ -9,16 +9,14 @@
 - Space to pin blog post linked titles (e.g. for job postings, upcoming events)
 - Let different subgroups directly link to their work (e.g. GIS)
 - Search engine
-
-Content (re)write
-Swag item choosing and design
-Sticker design (Will is interested)
-Accessibility and usability testing
-Design critique
-Info architecture
-First impression to convey
-What do people actually come to the site for (e.g. finding water fountains)
-Mission statement on front page?
-Latest blog post above the fold?
-(other ideas?)
-Package related posts, e.g. one post and/or page that links all posts about James and Sara's project
+- Content (re)write
+- Swag item choosing and design
+- Sticker design (Will is interested)
+- Accessibility and usability testing
+- Design critique
+- Info architecture
+- First impression to convey
+- What do people actually come to the site for (e.g. finding water fountains)
+- Mission statement on front page?
+- Latest blog post above the fold?
+- Package related posts, e.g. one post and/or page that links all posts about James and Sara's project
