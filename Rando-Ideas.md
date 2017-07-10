@@ -3,6 +3,8 @@ Actual issues are here: https://github.com/scholarslab/scholarslab.org/issues
 - Regular task list/rakefile for adding posts, updating people, etc.
 - Social media posting
 - Favicon
+- Spellcheck
+- Broken link search
 - Drafting vs. public posts
 - [x] RSS feed
 - Create "impact" (ugh) anecdotes (e.g. http://impactsunpacked.mcmaster.ca) that show us doing what we say we do  
