@@ -1,3 +1,5 @@
+Actual issues are here: https://github.com/scholarslab/scholarslab.org/issues
+
 - Create "impact" (ugh) anecdotes (e.g. http://impactsunpacked.mcmaster.ca) that show us doing what we say we do  
 - Different layouts/templates or site locations by type of post. E.g. to encourage quick news posts, game reviews, etc. If layouts aren't that different, maybe just use tags/categories instead to pull these into separate places on site?  
 - Make sure we're pulling in work/web presences of all staff
