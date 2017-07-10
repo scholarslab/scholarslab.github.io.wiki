@@ -1,6 +1,6 @@
 Actual issues are here: https://github.com/scholarslab/scholarslab.org/issues
 
-- Regular task list/rakefile fo adding posts, updating people, etc.
+- Regular task list/rakefile for adding posts, updating people, etc.
 - Social media posting
 - Drafting vs. public posts
 - RSS feed
