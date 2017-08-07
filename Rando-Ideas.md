@@ -1,6 +1,7 @@
 Actual issues are here: https://github.com/scholarslab/scholarslab.org/issues
 
 - Regular task list/rakefile for adding posts, updating people, etc.
+- UIowa Studio FAQ (scroll down) is nice: https://www.lib.uiowa.edu/studio/about/
 - Social media posting
 - Favicon
 - Spellcheck
