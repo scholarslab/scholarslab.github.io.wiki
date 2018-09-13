@@ -1,5 +1,10 @@
 # Meeting Notes
 
+## 13 September, 2018
+
+We made a quick pass through issues for this milestone; made sure that Amanda wasn't assigned on anything that someone else could do.
+
+Rest of meeting was work session on issues for this milestone.
 
 ## 6 September, 2018
 
