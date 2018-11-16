@@ -1,1 +1,1 @@
-Welcome to the scholarslab.org wiki homepage!
+Welcome to the scholarslab.org wiki!
