@@ -1,5 +1,4 @@
-# Documentation for SLab Alumni Page
-Where are Scholars' Lab alumni now? The Alumni Job Placement page prototype shares a visualization and brief general description of the employment categories past students now occupy on the Scholars' Lab website.
+Where are Scholars' Lab alumni now? The Alumni Placements page prototype shares a visualization and brief general description of the employment categories past students now occupy on the Scholars' Lab website.
 
 The page is not yet live. It exists in the `alumni_page` branch on the `scholarslab.github.io` public GitHub repository.
 
