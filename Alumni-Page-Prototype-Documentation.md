@@ -20,4 +20,4 @@ Only `_data/alumni-placements.yml` has to be edited to add new job or program co
 To update or edit context content, edit paragraphs inside `<div>` elements with IDs `#jobs-intro`, `#jobs-privacy`, `#jobs-description1`, and `#jobs-description2`.
 
 ## Credit
-This page and its content were developed by Winnie E. Pérez Martínez in collaboration with Laura Miller over the spring of 2026, as part of Winnie's internship with the Lab. Jeremy Boggs and Ronda Grizzle also provided essential assistance.
+This page and its content were developed by Winnie E. Pérez Martínez in collaboration with Laura Miller and Ronda Grizzle over the spring of 2026, as part of Winnie's internship with the Lab. Jeremy Boggs also provided essential assistance.
